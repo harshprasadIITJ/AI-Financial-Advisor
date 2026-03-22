@@ -357,7 +357,7 @@ if "chat_started" not in st.session_state:
 
 # ---------------- LOGIN PAGE ----------------
 def login_page():
-    st.title("🔐 Login / Signup")
+    st.title("Login / Signup")
 
     option = st.radio("Select Option", ["Login", "Signup"])
 
@@ -478,8 +478,8 @@ def get_initial_scheme_response():
         return "Could not fetch schemes"
 
 # ---------------- MAIN APP ----------------
-st.title("💰 AI Financial Advisor")
-st.write(f"👤 Logged in as: {st.session_state.username}")
+st.title("AI Financial Advisor")
+st.write(f"Logged in as: {st.session_state.username}")
 
 # Logout
 if st.button("Logout"):
@@ -527,13 +527,13 @@ if not st.session_state.chat_started:
         st.session_state.messages = [{
             "role": "assistant",
             "content": f"""
-📊 Savings: ₹{savings}
+Savings: ₹{savings}
 
-💡 Basic Advice:
+Basic Advice:
 - Save at least 20%
 - Build emergency fund
 
-🏛️ Schemes:
+Schemes:
 {scheme_response}
 
 Ask me anything.
